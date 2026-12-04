@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wanderly — discover beautiful destinations and plan your next trip." />
+  <title>Wanderly | Find Your Next Escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">✦</span> wanderly<span class="brand-dot">.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#planner">Trip planner</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-cta" href="#planner">Plan a trip <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Find your<br><em>somewhere.</em></h1>
+        <p class="hero-copy">Thoughtful journeys. Unforgettable places.<br> A little more wonder in every mile.</p>
+        <a class="button button-light" href="#destinations">Explore destinations <span>→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>Made for curious souls</span></div>
+      <div class="hero-count"><strong>01</strong><span> / 04</span></div>
+    </section>
+
+    <section class="search-wrap" aria-label="Find a destination">
+      <form class="search-panel" id="searchForm">
+        <label class="search-field">
+          <span class="field-icon">⌕</span>
+          <span><small>WHERE TO?</small><input id="destinationInput" type="text" placeholder="Search a destination" /></span>
+        </label>
+        <label class="search-field">
+          <span class="field-icon">◷</span>
+          <span><small>WHEN?</small><select id="seasonSelect"><option value="all">Any time</option><option value="winter">Winter</option><option value="summer">Summer</option><option value="monsoon">Monsoon</option></select></span>
+        </label>
+        <label class="search-field">
+          <span class="field-icon">♧</span>
+          <span><small>TRIP STYLE</small><select id="styleSelect"><option value="all">All experiences</option><option value="adventure">Adventure</option><option value="relax">Relaxation</option><option value="culture">Culture</option></select></span>
+        </label>
+        <button class="button search-button" type="submit">Find places <span>→</span></button>
+      </form>
+    </section>
+
+    <section class="section destinations-section" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">A WORLD OF POSSIBILITIES</p><h2>Places worth<br><em>the journey.</em></h2></div>
+        <p class="section-intro">From mountain air to ocean breeze, find the kind of place that stays with you long after you return.</p>
+      </div>
+      <div class="filter-row">
+        <div class="filter-pills" id="filterPills">
+          <button class="filter-pill active" data-filter="all">All places</button>
+          <button class="filter-pill" data-filter="adventure">Adventure</button>
+          <button class="filter-pill" data-filter="relax">Slow travel</button>
+          <button class="filter-pill" data-filter="culture">Culture</button>
+        </div>
+        <span class="results-count" id="resultsCount">06 destinations</span>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-name="manali" data-style="adventure" data-season="summer winter">
+          <div class="card-image image-manali"><span class="card-tag">HIMALAYAN ESCAPE</span><button class="save-btn" aria-label="Save Manali">♡</button></div>
+          <div class="card-info"><div><h3>Manali, India</h3><p>Snow peaks & pine trails</p></div><span class="card-price">₹₹</span></div>
+          <div class="card-meta"><span>⌖ Himachal Pradesh</span><span>✧ Adventure</span></div>
+        </article>
+        <article class="destination-card" data-name="jaipur" data-style="culture" data-season="winter">
+          <div class="card-image image-jaipur"><span class="card-tag">ROYAL HERITAGE</span><button class="save-btn" aria-label="Save Jaipur">♡</button></div>
+          <div class="card-info"><div><h3>Jaipur, India</h3><p>Palaces & pink streets</p></div><span class="card-price">₹₹</span></div>
+          <div class="card-meta"><span>⌖ Rajasthan</span><span>✧ Culture</span></div>
+        </article>
+        <article class="destination-card" data-name="kerala" data-style="relax" data-season="winter monsoon">
+          <div class="card-image image-kerala"><span class="card-tag">TROPICAL CALM</span><button class="save-btn" aria-label="Save Kerala">♡</button></div>
+          <div class="card-info"><div><h3>Alleppey, India</h3><p>Backwaters & houseboats</p></div><span class="card-price">₹₹</span></div>
+          <div class="card-meta"><span>⌖ Kerala</span><span>✧ Relaxation</span></div>
+        </article>
+        <article class="destination-card" data-name="varanasi" data-style="culture" data-season="winter summer">
+          <div class="card-image image-varanasi"><span class="card-tag">TIMELESS SPIRIT</span><button class="save-btn" aria-label="Save Varanasi">♡</button></div>
+          <div class="card-info"><div><h3>Varanasi, India</h3><p>Ghats & ancient stories</p></div><span class="card-price">₹</span></div>
+          <div class="card-meta"><span>⌖ Uttar Pradesh</span><span>✧ Culture</span></div>
+        </article>
+        <article class="destination-card" data-name="goa" data-style="relax" data-season="winter summer">
+          <div class="card-image image-goa"><span class="card-tag">COASTAL DAYS</span><button class="save-btn" aria-label="Save Goa">♡</button></div>
+          <div class="card-info"><div><h3>South Goa, India</h3><p>Quiet beaches & sunsets</p></div><span class="card-price">₹₹</span></div>
+          <div class="card-meta"><span>⌖ Goa</span><span>✧ Relaxation</span></div>
+        </article>
+        <article class="destination-card" data-name="rishikesh" data-style="adventure" data-season="summer winter monsoon">
+          <div class="card-image image-rishikesh"><span class="card-tag">RIVER ADVENTURE</span><button class="save-btn" aria-label="Save Rishikesh">♡</button></div>
+          <div class="card-info"><div><h3>Rishikesh, India</h3><p>River, yoga & wild trails</p></div><span class="card-price">₹</span></div>
+          <div class="card-meta"><span>⌖ Uttarakhand</span><span>✧ Adventure</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No destinations match those filters. Try another search.</p>
+    </section>
+
+    <section class="experience-band" id="experiences">
+      <div class="experience-photo"></div>
+      <div class="experience-copy">
+        <p class="eyebrow light">TRAVEL YOUR WAY</p>
+        <h2>Collect moments,<br><em>not just miles.</em></h2>
+        <p>Chase a sunrise, taste something new, take the scenic route. The best trips are the ones that feel like yours.</p>
+        <a class="text-link" href="#planner">Build your journey <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section planner-section" id="planner">
+      <div class="planner-intro">
+        <p class="eyebrow">A LITTLE DAYDREAMING</p>
+        <h2>Your next trip,<br><em>taking shape.</em></h2>
+        <p>Choose a destination and travel style. We'll help you sketch out a starting point.</p>
+      </div>
+      <form class="planner-card" id="plannerForm">
+        <label>Destination
+          <select id="plannerDestination" required>
+            <option value="">Choose a place</option>
+            <option>Manali</option><option>Jaipur</option><option>Alleppey</option>
+            <option>Varanasi</option><option>South Goa</option><option>Rishikesh</option>
+          </select>
+        </label>
+        <label>How many days?
+          <select id="daysSelect"><option>2 days</option><option selected>3 days</option><option>5 days</option><option>7 days</option></select>
+        </label>
+        <label>Your travel mood
+          <select id="moodSelect"><option>Adventure</option><option>Relaxation</option><option>Culture & food</option></select>
+        </label>
+        <button class="button planner-button" type="submit">Create my trip idea <span>→</span></button>
+        <div class="planner-result" id="plannerResult" aria-live="polite"></div>
+      </form>
+    </section>
+
+    <section class="quote-section" id="about">
+      <span class="quote-mark">“</span>
+      <blockquote>We travel not to escape life,<br>but for life not to escape us.</blockquote>
+      <p>THE WANDERLY PHILOSOPHY</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">✦</span> wanderly<span class="brand-dot">.</span></a>
+    <p>Go where you feel most alive.</p>
+    <div class="footer-bottom"><span>© 2026 Wanderly. College project demo.</span><a href="#top">Back to top ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
